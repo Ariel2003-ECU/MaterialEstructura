@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estructura de Datos - Portafolio</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #0055a5;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #003f7d;
+    }
+
+    section {
+      padding: 30px;
+      display: none;
+      max-width: 1000px;
+      margin: auto;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #0055a5;
+      border-bottom: 2px solid #0055a5;
+      padding-bottom: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #003366;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Asignatura: Estructura de Datos</h1>
+    <p>Basado en el sílabo oficial ESPOCH - Sede Orellana</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="mostrarUnidad(1)">Unidad 1</a>
+    <a href="#" onclick="mostrarUnidad(2)">Unidad 2</a>
+    <a href="#" onclick="mostrarUnidad(3)">Unidad 3</a>
+    <a href="#" onclick="mostrarUnidad(4)">Unidad 4</a>
+  </nav>
+
+  <section id="unidad1" class="active">
+    <h2>Unidad 1: Fundamentos e Introducción a las Estructuras de Datos</h2>
+    <ul>
+      <li>Introducción: Historia, características, ventajas y desventajas</li>
+      <li>Tipos de datos: primitivos, compuestos, agregados y abstractos</li>
+      <li>Datos compuestos: vectores, matrices y registros</li>
+      <li>Fundamentos de algoritmia: concepto, representación y ciencias de la computación</li>
+    </ul>
+  </section>
+
+  <section id="unidad2">
+    <h2>Unidad 2: Estructuras de Datos Lineales</h2>
+    <ul>
+      <li>Pilas (Stack): concepto, operaciones y aplicaciones</li>
+      <li>Colas (Queue): tipos, operaciones y aplicaciones</li>
+      <li>Listas (List): nodos, tipos, operaciones y aplicaciones</li>
+    </ul>
+  </section>
+
+  <section id="unidad3">
+    <h2>Unidad 3: Estructuras de Datos No Lineales</h2>
+    <ul>
+      <li>Visualización de algoritmos y herramientas</li>
+      <li>Árboles: definición, representación, recorrido y métodos</li>
+      <li>Grafos: definición, tipos y propiedades</li>
+    </ul>
+  </section>
+
+  <section id="unidad4">
+    <h2>Unidad 4: Búsqueda y Ordenamiento</h2>
+    <ul>
+      <li>Análisis de algoritmos: complejidad temporal y espacial</li>
+      <li>Ordenamientos: burbuja, quicksort, mergesort</li>
+      <li>Búsquedas: secuencial, binaria y hash</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Estructura de Datos - ESPOCH Orellana | Docente: Ing. Pedro Aguilar | Estudiante: Ariel Bustos</p>
+  </footer>
+
+  <script>
+    function mostrarUnidad(num) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById("unidad" + num).classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
